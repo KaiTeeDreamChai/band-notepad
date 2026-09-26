@@ -151,6 +151,8 @@ band-notepad/
 ├── quickapp.config.js             # 快应用工程配置
 ├── package.json                   # 依赖与编译脚本
 ├── LICENSE                        # MIT 开源许可证
+├── PROGRESS.md                    # 版本演进与开发进度追踪
+├── AGENT.md                       # AI Agent 研发与维护全景指南
 └── README.md                      # 项目说明文档
 ```
 
